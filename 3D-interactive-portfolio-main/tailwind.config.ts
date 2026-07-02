@@ -94,3 +94,8 @@ function addVariablesForColors({ addBase, theme }: any) {
     ":root": newVars,
   });
 }
+// This plugin generates CSS variables for all Tailwind color classes.
+// For example, the Tailwind color class `bg-gray-200` will have a corresponding
+// CSS variable `--gray-200` that can be used in custom CSS.
+// This ensures consistent color usage across the application and allows for
+// dynamic theming by modifying the CSS variables.
