@@ -12,10 +12,6 @@ const PROJECTS = [
   {
     id: 1,
     name: "AI Dockerfile optimizer",
-    description: `AI-Docker-file-optimizer helps optimize Dockerfiles for smaller, more efficient images. 
-            Simply paste your Dockerfile, and the app analyzes it for best practices and size 
-            optimization tips. It then provides a refactored, optimized version of the Dockerfile. 
-            Deployed on Vercel, it ensures fast and easy access to Dockerfile optimization..`,
     link: "https://ai-docker-file-optimizer.netlify.app/",
     images: [
       "/assets/projects-screenshots/aidockerfileoptimizer/1.png",
@@ -131,3 +127,6 @@ function Page() {
 }
 
 export default Page;
+    description: `AI-Dockerfile-optimizer helps optimize Dockerfiles for smaller, more efficient images. Simply paste your Dockerfile, and the app analyzes it for best practices and size optimization tips. It then provides a refactored, optimized version of the Dockerfile. Deployed on Vercel, it ensures fast and easy access to Dockerfile optimization.`,
+      <h1 className="text-4xl font-extrabold text-center mb-8 text-gray-800">Projects</h1>
+              <a href={project.link} className="text-blue-600 hover:underline mt-4 block font-medium">
