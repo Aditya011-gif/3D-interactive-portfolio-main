@@ -74,3 +74,7 @@ export default Page;
     const message = formData.get('message');
     console.log('Email:', email, 'Message:', message);
         <form onSubmit={handleSubmit} className="space-y-8">
+    const email = formData.get("email");
+    const subject = formData.get("subject");
+    const message = formData.get("message");
+    console.log("Form submitted:", { email, subject, message });
