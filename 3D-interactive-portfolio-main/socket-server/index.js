@@ -141,3 +141,4 @@ const PORT = process.env.PORT || 4000;
 server.listen(PORT, () => {
   console.log(`Socket server is listening on port ${PORT}`);
 });
+    flag = getFlagForCountry(cloudflareCountry); // Assuming a function `getFlagForCountry` exists
