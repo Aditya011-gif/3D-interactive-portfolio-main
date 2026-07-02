@@ -99,3 +99,4 @@ function addVariablesForColors({ addBase, theme }: any) {
 // CSS variable `--gray-200` that can be used in custom CSS.
 // This ensures consistent color usage across the application and allows for
 // dynamic theming by modifying the CSS variables.
+          foreground: "hsl(var(--muted-foreground))"
