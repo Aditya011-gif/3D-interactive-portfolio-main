@@ -3,8 +3,6 @@ import React from "react";
 function Page() {
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-    console.log(event)
   }
   return (
     <section>
@@ -12,7 +10,6 @@ function Page() {
         <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-center text-zinc-200">
           Contact Me
         </h2>
-        <form action="#" className="space-y-8">
           <div>
             <label
               htmlFor="email"
@@ -71,3 +68,9 @@ function Page() {
 }
 
 export default Page;
+    event.preventDefault();
+    const formData = new FormData(event.currentTarget);
+    const email = formData.get('email');
+    const message = formData.get('message');
+    console.log('Email:', email, 'Message:', message);
+        <form onSubmit={handleSubmit} className="space-y-8">
