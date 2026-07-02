@@ -111,3 +111,7 @@ Feel free to reach out to me for collaboration, feedback, or just to say hi! üò
 ---
 
 ‚≠ê If you like this project, don't forget to give it a star!
+# 3D Interactive Portfolio
+[![Build Status](https://img.shields.io/github/actions/workflow/status/Abhiz2411/3D-interactive-portfolio/ci.yml)](https://github.com/Abhiz2411/3D-interactive-portfolio/actions)
+[![License](https://img.shields.io/github/license/Abhiz2411/3D-interactive-portfolio)](LICENSE)
+[![Dependencies](https://img.shields.io/david/Abhiz2411/3D-interactive-portfolio)](https://david-dm.org/Abhiz2411/3D-interactive-portfolio)
