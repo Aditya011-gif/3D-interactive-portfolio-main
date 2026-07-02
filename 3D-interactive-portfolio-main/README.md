@@ -115,3 +115,4 @@ Feel free to reach out to me for collaboration, feedback, or just to say hi! ðŸ˜
 [![Build Status](https://img.shields.io/github/actions/workflow/status/Abhiz2411/3D-interactive-portfolio/ci.yml)](https://github.com/Abhiz2411/3D-interactive-portfolio/actions)
 [![License](https://img.shields.io/github/license/Abhiz2411/3D-interactive-portfolio)](LICENSE)
 [![Dependencies](https://img.shields.io/david/Abhiz2411/3D-interactive-portfolio)](https://david-dm.org/Abhiz2411/3D-interactive-portfolio)
+This repository contains the source code for my 3D interactive portfolio website. It showcases my skills, projects, and personality through a visually engaging and interactive design.
